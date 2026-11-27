@@ -1,5 +1,5 @@
 '''
-3.	Desenvolver uma estrutura modular com uma função que recebe através
+3.	Desenvolver uma função que recebe através
 de parâmetro dois números inteiros e retorna um valor booleano indicando
 se o primeiro número é múltiplo do segundo.
 '''
