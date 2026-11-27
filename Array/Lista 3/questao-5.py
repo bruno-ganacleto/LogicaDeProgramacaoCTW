@@ -8,3 +8,20 @@ de peças vendidas por todos os vendedores e para cada vendedor calcule e mostre
 o valor total da venda, isto é, a quantidade de peças * o preço da peça.
 '''
 
+def calc_vendas():
+    pecas = []
+    precos = []
+    for i in range(10):
+        print(f"===== {i+1}º VENDEDOR =====")
+        pecas.append(int(input("Peças Vendidas: ")))
+        precos.append(int(input("Preço da Peça: ")))
+        print()
+
+    print("Quantidade total de peças vendidas:", sum(pecas))
+    print("="*20)
+    print("Valor total das vendas:")
+    for i in range(10):
+        print(f"{i+1}º vendedor - R$ {pecas[i] * precos[i]}")
+
+
+calc_vendas()
